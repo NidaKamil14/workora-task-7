@@ -1,6 +1,6 @@
 # Day Board in React
 
-**Live app** · Pending deployment
+**Live app** · [Day Board on GitHub Pages](https://nidakamil14.github.io/workora-task-7/)
 
 Day Board is a React and Vite rebuild of the Task 3 to-do board, made for Workora Web Development Task 7.
 
@@ -44,7 +44,9 @@ npm run dev
 
 ## Deploy
 
-Import the repository into Netlify or Vercel as a Vite project. Use `npm run build` as the build command and `dist` as the output directory. Use Node.js 22 or 24, then add the public app URL at the top of this README.
+The GitHub Pages workflow runs the checks, builds the app, and publishes `dist` on pushes to `main`.
+
+Import the repository into Netlify or Vercel as a Vite project. Use `npm run build` as the build command and `dist` as the output directory. Use Node.js 22 or 24.
 
 ## What this project demonstrates
 
